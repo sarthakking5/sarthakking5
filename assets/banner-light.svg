@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" role="img" aria-label="Sarthak Kinger, AI engineer and data scientist">
+<rect x="1" y="1" width="1198" height="238" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+<g stroke="#afb8c1" stroke-width="1.5"><path d="M800 70L890 45"/><path d="M800 70L890 95"/><path d="M800 70L890 145"/><path d="M800 70L890 195"/><path d="M800 120L890 45"/><path d="M800 120L890 95"/><path d="M800 120L890 145"/><path d="M800 120L890 195"/><path d="M800 170L890 45"/><path d="M800 170L890 95"/><path d="M800 170L890 145"/><path d="M800 170L890 195"/><path d="M890 45L980 70"/><path d="M890 45L980 120"/><path d="M890 45L980 170"/><path d="M890 95L980 70"/><path d="M890 95L980 120"/><path d="M890 95L980 170"/><path d="M890 145L980 70"/><path d="M890 145L980 120"/><path d="M890 145L980 170"/><path d="M890 195L980 70"/><path d="M890 195L980 120"/><path d="M890 195L980 170"/><path d="M980 70L1070 120"/><path d="M980 120L1070 120"/><path d="M980 170L1070 120"/></g>
+<g fill="#f6f8fa" stroke="#8c959f" stroke-width="2"><circle cx="800" cy="70" r="7"/><circle cx="800" cy="170" r="7"/><circle cx="890" cy="45" r="7"/><circle cx="890" cy="145" r="7"/><circle cx="890" cy="195" r="7"/><circle cx="980" cy="70" r="7"/><circle cx="980" cy="170" r="7"/></g>
+<path d="M800 120L890 95L980 120L1070 120" fill="none" stroke="#0969da" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#0969da"><circle cx="800" cy="120" r="8"/><circle cx="890" cy="95" r="8"/><circle cx="980" cy="120" r="8"/><circle cx="1070" cy="120" r="11"/></g>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="64" y="112" font-size="56" font-weight="700" fill="#1f2328">Sarthak Kinger</text>
+<text x="66" y="156" font-size="27" fill="#59636e">AI engineer and data scientist</text>
+</g>
+<rect x="66" y="180" width="56" height="5" rx="2.5" fill="#0969da"/>
+</svg>
