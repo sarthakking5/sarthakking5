@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Sarthak Kinger, AI engineer and data scientist" src="assets/banner-light.svg" width="100%">
+  <img alt="Sarthak Kinger, AI engineer and Data Scientist" src="assets/banner-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@ Write-ups of confidential work, without code or data.
 <tr>
 <td width="50%" valign="top">
 
-### 💳 [Payment Risk Classification](https://github.com/sarthakking5/Payment-Risk-Classification)
+### [Payment Risk Classification](https://github.com/sarthakking5/Payment-Risk-Classification)
 
 Predicts how late an overdue customer will pay, so that collection teams contact the right people first. Scores run daily and feed a dashboard.
 
@@ -28,7 +28,7 @@ Predicts how late an overdue customer will pay, so that collection teams contact
 </td>
 <td width="50%" valign="top">
 
-### 🚗 [Insurance Pricing](https://github.com/sarthakking5/Insurance-Pricing)
+### [Insurance Pricing](https://github.com/sarthakking5/Insurance-Pricing)
 
 Estimates the claims cost of a leased vehicle by modeling how often incidents happen and how much they cost.
 
